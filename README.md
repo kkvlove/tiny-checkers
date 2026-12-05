@@ -22,9 +22,10 @@ unseeded randomness, so a replay plays the same moves.
 
 ## Size
 
-`main.py` is a compressed payload with a small unpacker (zlib + base85);
-the payload and the unpacker together are at most 4,096 bytes. The
-readable source it unpacks is kept in the build notes, not in this repo.
+`main.py` is the readable engine packed by the kit's `compress` command
+(an LZMA stream with a small stub); the packed file is at most 4,096
+bytes. The readable source it unpacks is kept in the build notes, not in
+this repo.
 
 ## Run it
 
